@@ -1,0 +1,50 @@
+{
+    "top_complex_files": [
+        {
+            "file_path": "codesense\\frontend\\app.py",
+            "chunk_count": 27
+        },
+        {
+            "file_path": "codesense\\backend\\agent.py",
+            "chunk_count": 22
+        },
+        {
+            "file_path": "codesense\\backend\\main.py",
+            "chunk_count": 20
+        },
+        {
+            "file_path": "codesense\\backend\\ingestion.py",
+            "chunk_count": 19
+        },
+        {
+            "file_path": "README.md",
+            "chunk_count": 12
+        },
+        {
+            "file_path": "codesense\\backend\\chains.py",
+            "chunk_count": 7
+        },
+        {
+            "file_path": "codesense\\backend\\embeddings.py",
+            "chunk_count": 5
+        },
+        {
+            "file_path": ".gitignore",
+            "chunk_count": 1
+        },
+        {
+            "file_path": "codesense\\backend\\requirements.txt",
+            "chunk_count": 1
+        }
+    ],
+    "languages": {
+        "md": 12,
+        "py": 100,
+        "txt": 1
+    },
+    "entry_points": [
+        "codesense\\backend\\main.py",
+        "codesense\\frontend\\app.py"
+    ],
+    "repo_summary": "[Hugging Face API key missing or placeholder. Cannot generate summary.]"
+}
